@@ -1,1 +1,5 @@
 # AI_Solutions
+
+AI-Solutions is a fictional startup company in Sunderland, UK that offers AI software solutions to business entities from various industries. The firm primarily has this digital employee experience improvement with artificial intelligence virtual assistants, process automation, analytics, and a rapid prototyping of software.
+
+The purpose of this project was to create an AI-Solutions website that is professional, responsive and secure to establish a digital platform that allows for the marketing of the services and displays the previous projects and testimonials completed for AI-Solutions. In addition, articles, event gallery and client- submission contact forms were also to be implemented. There is also a password protected admin panel to handle the customers queries and feedbacks using the CRUD operations (Create, Read, Update, and Delete) within the system. HTML, CSS, JavaScript, PHP and MySQL on local server (XAMPP) are used in the development of the website. This project involves both the development skills of frontend and backend, database integration and the implementation of the basic security.
