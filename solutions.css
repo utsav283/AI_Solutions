@@ -1,0 +1,368 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0ea5e9;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.navbar a {
+    color: #cbd5f5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar a:hover,
+.navbar .active {
+    color: #0ea5e9;
+}
+
+.nav-btn {
+    background: #0ea5e9;
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: white;
+}
+
+/* HERO */
+.solutions-hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: radial-gradient(circle at top, #1e293b, #020617);
+}
+
+.solutions-hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.solutions-hero p {
+    max-width: 600px;
+    margin: auto;
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+/* SECTIONS */
+.section,
+.section-alt {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.section-alt {
+    background: #020617;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 40px;
+}
+
+/* SOLUTION CARDS */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.solution-card {
+    background: #020617;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #1e293b;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.solution-card:hover {
+    transform: translateY(-6px);
+    border-color: #0ea5e9;
+}
+
+.card-icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.solution-card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.solution-card p {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+
+.solution-card ul {
+    margin-left: 18px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: #cbd5f5;
+}
+
+.learn-more {
+    color: #0ea5e9;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* PROCESS */
+.process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.process-step {
+    background: #020617;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #1e293b;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    background: #0ea5e9;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+/* INDUSTRIES */
+.industries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.industry-badge {
+    background: #020617;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #1e293b;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+/* CTA */
+.cta-banner {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #0ea5e9, #2563eb);
+    color: white;
+    margin-top: 60px;
+}
+
+.cta-banner p {
+    margin: 10px 0 20px;
+}
+
+.btn-white {
+    background: white;
+    color: #2563eb;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 30px;
+    background: #020617;
+    border-top: 1px solid #1e293b;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* ========================= */
+/* CHATBOT */
+/* ========================= */
+
+.chatbot-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #38bdf8;
+    color: #000;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    z-index: 1000;
+}
+
+.chatbot-window {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 320px;
+    height: 420px;
+    background: #020617;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+    transform: scale(0);
+    transform-origin: bottom right;
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+.chatbot-window.open {
+    transform: scale(1);
+}
+
+.chatbot-header {
+    background: #38bdf8;
+    color: #000;
+    padding: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.chatbot-header .dot {
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+}
+
+.chatbot-messages {
+    flex: 1;
+    padding: 12px;
+    overflow-y: auto;
+    font-size: 13px;
+}
+
+.chat-msg {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.chat-msg.user {
+    justify-content: flex-end;
+}
+
+.chat-avatar {
+    width: 28px;
+    height: 28px;
+    background: #1e293b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    margin-right: 8px;
+}
+
+.chat-msg.user .chat-avatar {
+    order: 2;
+    margin-left: 8px;
+    margin-right: 0;
+}
+
+.chat-bubble {
+    background: #1e293b;
+    padding: 8px 12px;
+    border-radius: 10px;
+    max-width: 70%;
+    color: #e2e8f0;
+}
+
+.chat-msg.user .chat-bubble {
+    background: #38bdf8;
+    color: #000;
+}
+
+.chatbot-input {
+    display: flex;
+    border-top: 1px solid #1e293b;
+}
+
+.chatbot-input input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    outline: none;
+    background: #020617;
+    color: #fff;
+    font-size: 13px;
+}
+
+.chatbot-input input::placeholder {
+    color: #64748b;
+}
+
+.chatbot-input button {
+    background: #38bdf8;
+    border: none;
+    padding: 10px 14px;
+    cursor: pointer;
+    color: #000;
+    font-size: 15px;
+    transition: background 0.2s;
+}
+
+.chatbot-input button:hover {
+    background: #0ea5e9;
+}
